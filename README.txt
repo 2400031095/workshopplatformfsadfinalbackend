@@ -1,0 +1,1 @@
+Full modules skeleton: auth, trains, bookings, admin. Import as Maven project in Eclipse.
